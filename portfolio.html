@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <header id="home">
+
+        <nav>
+            <div class="container">
+                <div class="navbar">
+                    <img src="img/Group (3).png" alt="">
+
+                    <!-- Hamburger icon -->
+                    <div class="menu-toggle" id="menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <ul id="nav-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#ABOUT_ME">About me</a></li>
+                        <li><a href="#SKILLS">Skills</a></li>
+                        <li><a href="#CONTACT">Contact me</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container heder_content">
+            <div class="heder_left-text">
+                <h1>Hi, I am</h1>
+                <h2>Behruzbek Zinatov</h2>
+                <h3>Front-end Developer</h3>
+                <button>Resume</button>
+                <div class="emblema">
+                    <a href=""> <img src="img/Vector.png" alt=""></a>
+                    <a href="https://github.com/Begi0804"><img src="img/Vector (1).png" alt=""></a>
+                    <a href=""> <img src="img/Vector (3).png" alt=""></a>
+                </div>
+            </div>
+            <div class="right_img">
+                <img src="img/image 17.png" alt="">
+            </div>
+        </div>
+    </header>
+    <!-------->
+    <section id="ABOUT_ME">
+        <div class="container">
+            <div class="ABOUT_ME">
+                <h3 class="section_title">ABOUT ME</h3>
+                <div class="ABOUT_ME-info-1">
+                    <div class="ABOUT_ME-left-IMG">
+                        <img src="img/image 17.png" alt="">
+                    </div>
+                    <div class="ABOUT_ME-RIGHT-text">
+                        <h3>I am Behruzbek</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet vulputate tristique quam felis.
+                            Id phasellus dui orci vulputate consequat nulla proin. Id sit scelerisque neque, proin
+                            bibendum diam.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--------->
+    <section id="SKILLS">
+        <div class="container">
+            <h3 class="section_title">SKILLS</h3>
+            <div class="SKILLS_LEFT-text">
+                <div class="skills-text">
+                    <h3>Professional Skills</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur <br>adipiscing elit. Amet vulputate tristique<br> quam
+                        felis. Id phasellus dui orci.</p>
+
+                    <div class="skill">
+                        <div class="html2">
+                            <h3>HTML</h3>
+                            <p>96%</p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line html"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="html2">
+                            <h3>css</h3>
+                            <p>94%</p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line css"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="html2">
+                            <h3>JAVASCRIPT</h3>
+                            <p>5%</p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line js"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="html2">
+                            <h3>REACTJS</h3>
+                            <p>0%</p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line react"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="html2">
+                            <h3>TAILWINDCSS</h3>
+                            <p>0%</p>
+                        </div>
+                        <div class="line-box">
+                            <div class="line tailwindcss"></div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="skills-img">
+                    <img src="img/image 19.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-------->
+    <section id="CONTACT">
+        <div class="container">
+            <div class="CONTACT">
+                <h3 class="section_title">CONTACT</h3>
+                <form action="" class="contact-text">
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="email">
+                    <textarea name="" id="massage-text" placeholder="Your message"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer">
+                <a href="#home"> <img src="img/ic_baseline-double-arrow.svg" alt="">
+                    <h4>BACK TO TOP</h4>
+                </a>
+                <div class="footer-vectors">
+                    <img src="img/Vector.svg" alt="">
+                    <img src="img/Vector (1).svg" alt="">
+                    <img src="img/Vector (2).svg" alt="">
+                </div>
+                <p>@2025 Behruzbek Zinatov</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('show');
+        });
+
+        // Havolani bosganda menyuni yopish
+        document.querySelectorAll('#nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('show');
+            });
+        });
+    </script>
+
+</body>
+
+</html>
